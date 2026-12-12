@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Explorez les résultats de Nimbus et Nimbus Lake, deux projets data de Maëlla Makoulo.">
+<title>Nimbus · Portfolio Data</title>
+<style>
+:root{color-scheme:dark;--bg:#0b111c;--panel:#111b2b;--panel2:#0e1725;--line:#25354b;--muted:#a0b0c6;--ink:#edf5ff;--mint:#68e0c3;--blue:#8baaff;--violet:#c3afff;font:16px/1.5 system-ui,sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink)}button,select{font:inherit}button{cursor:pointer}a{color:inherit}button:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid var(--mint);outline-offset:4px}button:hover,select:hover{border-color:var(--mint)}[hidden]{display:none!important}.wrap{max-width:1220px;margin:auto;padding:0 34px}.top{border-bottom:1px solid var(--line);background:#0d1522}.top .wrap,.foot{display:flex;justify-content:space-between;align-items:center;gap:14px}.top .wrap{min-height:65px}.brand{display:flex;align-items:center;gap:12px;font-weight:750}.mark{width:24px;height:24px;border:1px solid #65dcc9;border-radius:8px;display:grid;place-items:center;color:var(--mint);font-size:14px}.owner,.muted{color:var(--muted)}.hero{background:radial-gradient(ellipse at 87% 2%,#142e3c 0,transparent 58%),linear-gradient(115deg,#121f35,#0f1829);border-bottom:1px solid var(--line)}.hero .wrap{padding-top:37px}.hero h1{font-size:clamp(2.4rem,5.6vw,4.35rem);letter-spacing:-.065em;line-height:1.04;margin:0 0 12px}.hero p{margin:0 0 26px;color:#b9c9de;max-width:660px}.tabs{display:flex;gap:25px}.tabs button{border:0;border-bottom:3px solid transparent;border-radius:0;background:transparent;color:var(--muted);padding:10px 0 13px;font-weight:740}.tabs button[aria-pressed=true]{color:var(--mint);border-bottom-color:var(--mint)}main{padding-top:24px!important;padding-bottom:38px!important}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:0 0 16px}.stat,.card{background:var(--panel);border:1px solid var(--line);border-radius:16px}.stat{padding:14px 18px}.stat span{color:var(--muted);display:block;font-size:.88rem}.stat strong{font-size:1.65rem;letter-spacing:-.035em;font-variant-numeric:tabular-nums}.card{padding:18px 20px;margin-bottom:16px;min-width:0}.grid{display:grid;grid-template-columns:minmax(0,1.67fr) minmax(0,1fr);gap:16px}.heading{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap}h2{font-size:1.12rem;margin:0 0 4px;letter-spacing:-.02em}h3{margin:0;font-size:1rem}p.small,.small{font-size:.875rem;color:var(--muted);margin:0}.filters{display:flex;flex-wrap:wrap;gap:10px;margin:13px 0 12px}.filters label{flex:1;min-width:135px;font-size:.875rem;color:var(--muted)}select{display:block;width:100%;margin-top:4px;padding:8px 26px 8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--panel2);color:var(--ink)}.legend{font-size:.86rem;color:var(--muted);display:flex;align-items:center;gap:14px}.legend i{display:inline-block;width:10px;height:10px;background:var(--blue);border-radius:50%;margin-right:5px}.legend i.hot{background:var(--mint)}canvas{display:block;width:100%;height:224px;margin-top:5px}.tablewrap{overflow:auto;max-height:276px}table{border-collapse:collapse;width:100%;text-align:left;font-size:.89rem;font-variant-numeric:tabular-nums;white-space:nowrap}th,td{padding:8px 9px;border-bottom:1px solid var(--line)}th{color:var(--muted);font-weight:620;position:sticky;top:0;background:var(--panel);z-index:1}.num{text-align:right}.chips{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}.chips button,.action{background:var(--panel2);border:1px solid var(--line);border-radius:8px;padding:6px 10px;color:var(--ink);font-size:.86rem}.chips button[aria-pressed=true]{background:#153a3a;color:#a6f2dd;border-color:#38857b}.value{font-size:2rem;color:var(--mint);font-weight:740;letter-spacing:-.045em}.kv{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-bottom:1px solid var(--line)}.kv:last-child{border-bottom:0}.kv span{color:var(--muted)}.foot{border-top:1px solid var(--line);padding-top:16px;font-size:.875rem;color:var(--muted)}.metric{display:grid;grid-template-columns:1fr auto;gap:4px 12px;margin:13px 0}.track{height:8px;background:#233149;border-radius:6px;grid-column:1/-1;overflow:hidden}.track i{display:block;height:100%;background:var(--mint);border-radius:6px}.track i.reference{background:var(--blue)}.events{list-style:none;padding:0;margin:10px 0}.events li{display:flex;justify-content:space-between;gap:8px;padding:6px 8px;border-bottom:1px solid var(--line);color:var(--muted)}.events li.current{color:var(--mint);background:#163235}.event-buttons{display:flex;gap:8px;margin:10px 0}.action:disabled{opacity:.5;cursor:default}.event-output{min-height:3em}.stack{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.stack span{border:1px solid var(--line);border-radius:7px;padding:4px 8px;font-size:.83rem;color:var(--muted)}
+@media(max-width:850px){.grid{grid-template-columns:1fr}.wrap{padding-left:22px;padding-right:22px}}@media(max-width:500px){.wrap{padding-left:13px;padding-right:13px}.owner{font-size:.83rem}.stats{gap:7px}.stat{padding:8px 9px}.stat strong{font-size:1.2rem}.stat span{font-size:.78rem}.card{padding:14px}.foot{flex-wrap:wrap}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><div class="brand"><span class="mark" aria-hidden="true">N</span> Portfolio Data</div><div class="owner">Maëlla Makoulo · ESEO</div></div></header>
+<div class="hero"><div class="wrap">
+<h1>Explorer les données météo</h1>
+<p>Deux projets, des relevés bruts à la climatologie journalière et à la prévision de pluie.</p>
+<nav class="tabs" aria-label="Projets"><button type="button" aria-pressed="true" aria-controls="lake" data-view="lake">Nimbus Lake</button><button type="button" aria-pressed="false" aria-controls="nimbus" data-view="nimbus">Nimbus</button></nav>
+</div></div>
+<main class="wrap">
+<section id="lake" aria-label="Nimbus Lake">
+<div class="stats"><div class="stat"><strong id="silver-count">2 687</strong><span>Observations Silver</span></div><div class="stat"><strong id="gold-count">70</strong><span>Agrégats Gold</span></div><div class="stat"><strong id="station-count">9</strong><span>Stations</span></div></div>
+<div class="grid">
+<article class="card">
+<h2>Températures journalières</h2><p class="small" id="chart-description">Moyenne des minima et maxima par jour. Le 8 janvier est partiel.</p>
+<div class="filters"><label for="station">Station<select id="station"></select></label><label for="day">Date<select id="day"></select></label></div>
+<div class="legend"><span><i></i> Minimum</span><span><i class="hot"></i> Maximum</span></div>
+<canvas id="temperature" role="img" aria-label="Courbes de températures en degrés Celsius" aria-describedby="chart-description"></canvas>
+</article>
+<article class="card"><div class="heading"><div><h2>Table Gold</h2><p id="row-count" class="small" aria-live="polite"></p></div></div>
+<div class="tablewrap"><table aria-label="Résultats Gold filtrés"><thead><tr><th>Jour</th><th>Station</th><th class="num">Min °C</th><th class="num">Max °C</th><th class="num">Relevés</th></tr></thead><tbody id="gold-rows"></tbody></table></div>
+</article>
+</div>
+<div class="grid">
+<article class="card"><h2>Correction Iceberg</h2><p class="small">Température maximale de la station 00007 le 1er janvier 2024.</p>
+<div class="chips" aria-label="Version de la table"><button type="button" aria-pressed="true" data-snapshot="old">Snapshot initial</button><button type="button" aria-pressed="false" data-snapshot="current">Snapshot courant</button></div>
+<div aria-live="polite"><div class="value" id="snapshot-value">8,36 °C</div><p class="small" id="snapshot-text">Valeur lue avant la correction.</p></div>
+</article>
+<article class="card"><h2>Mémoire DuckDB</h2><p class="small">Agrégation de 29 224 000 lignes.</p>
+<div class="chips" aria-label="Limite mémoire"><button type="button" aria-pressed="false" data-memory="4GB">4 Go</button><button type="button" aria-pressed="false" data-memory="512MB">512 Mo</button><button type="button" aria-pressed="false" data-memory="128MB">128 Mo</button><button type="button" aria-pressed="true" data-memory="64MB">64 Mo</button></div>
+<div aria-live="polite"><div class="kv"><span>Durée</span><strong id="duration"></strong></div><div class="kv"><span>Pic mémoire</span><strong id="peak"></strong></div><div class="kv"><span>Débordement sur disque</span><strong id="spill"></strong></div></div>
+</article>
+</div>
+</section>
+<section id="nimbus" aria-label="Nimbus" hidden>
+<div class="stats"><div class="stat"><strong>1 085</strong><span>Relevés acceptés</span></div><div class="stat"><strong>10</strong><span>Lignes rejetées</span></div><div class="stat"><strong>205</strong><span>Exemples dans le test temporel</span></div></div>
+<div class="grid">
+<article class="card"><h2>Rapport par station</h2><p class="small">Mesures de température valides dans le rapport Nimbus.</p>
+<div class="tablewrap"><table><thead><tr><th>Station</th><th class="num">Relevés</th><th class="num">Min °C</th><th class="num">Moy. °C</th><th class="num">Max °C</th></tr></thead><tbody><tr><td>Brest</td><td class="num">353</td><td class="num">−0,4</td><td class="num">12,0</td><td class="num">22,8</td></tr><tr><td>Lyon</td><td class="num">357</td><td class="num">−2,4</td><td class="num">12,7</td><td class="num">27,9</td></tr><tr><td>Vélizy</td><td class="num">352</td><td class="num">−1,2</td><td class="num">11,5</td><td class="num">24,4</td></tr></tbody></table></div>
+</article>
+<article class="card"><h2>Prévision de pluie</h2><p class="small">Exactitude à partir du 19 octobre 2025, sur données synthétiques.</p>
+<div class="metric"><span>Classe majoritaire</span><strong>60,5 %</strong><div class="track"><i class="reference" style="width:60.5%"></i></div></div>
+<div class="metric"><span>Régression JAX</span><strong>69,3 %</strong><div class="track"><i style="width:69.3%"></i></div></div>
+<div class="metric"><span>Arbre de décision</span><strong>68,8 %</strong><div class="track"><i style="width:68.8%"></i></div></div>
+</article>
+</div>
+<article class="card"><h2>Streaming par fenêtres</h2><p class="small">Rejouez le flux de Brest. Les fenêtres couvrent deux jours et la déduplication utilise l’identifiant du relevé.</p>
+<ol class="events"><li><span>Jour 0 · Relevé a</span><strong>10 °C</strong></li><li><span>Jour 1 · Relevé b</span><strong>14 °C</strong></li><li><span>Jour 0 · Relevé a</span><strong>10 °C</strong></li><li><span>Jour 2 · Relevé c</span><strong>18 °C</strong></li></ol>
+<div class="event-buttons"><button class="action" id="next-event" type="button">Événement suivant</button><button class="action" id="reset-events" type="button">Recommencer</button></div>
+<p class="event-output small" id="event-output" aria-live="polite">Aucun relevé traité.</p>
+</article>
+</section>
+<footer class="foot"><span>Maëlla Makoulo · Projets académiques ESEO</span><span>Résultats de démonstration · Données synthétiques</span></footer>
+</main>
+<script type="application/json" id="results">{"gold":[{"date":"2024-01-01","ic_id":"00007","tn":-1.839999999999975,"tx":8.360000000000014,"rr":5.459999999999999,"n_obs":94},{"date":"2024-01-01","ic_id":"05784007","tn":-0.7,"tx":5.6,"rr":null,"n_obs":3},{"date":"2024-01-01","ic_id":"07383","tn":-2.7,"tx":6.2,"rr":9.5,"n_obs":22},{"date":"2024-01-01","ic_id":"07706","tn":0.9,"tx":10.6,"rr":9.4,"n_obs":22},{"date":"2024-01-01","ic_id":"07724","tn":2.6,"tx":11.8,"rr":7.6,"n_obs":23},{"date":"2024-01-01","ic_id":"07873","tn":0.4,"tx":9.1,"rr":0.0,"n_obs":23},{"date":"2024-01-01","ic_id":"35136009","tn":-2.4,"tx":4.2,"rr":null,"n_obs":3},{"date":"2024-01-01","ic_id":"MNWERO092","tn":5.270000000000039,"tx":15.110000000000014,"rr":0.0,"n_obs":93},{"date":"2024-01-01","ic_id":"STATIC0253","tn":-7.289999999999964,"tx":2.5300000000000296,"rr":0.0,"n_obs":91},{"date":"2024-01-02","ic_id":"00007","tn":-0.25,"tx":9.830000000000041,"rr":0.0,"n_obs":93},{"date":"2024-01-02","ic_id":"05784007","tn":2.7,"tx":9.1,"rr":null,"n_obs":3},{"date":"2024-01-02","ic_id":"07383","tn":-6.6,"tx":2.7,"rr":0.0,"n_obs":23},{"date":"2024-01-02","ic_id":"07706","tn":0.2,"tx":9.5,"rr":0.0,"n_obs":24},{"date":"2024-01-02","ic_id":"07724","tn":-0.2,"tx":9.3,"rr":14.599999999999998,"n_obs":24},{"date":"2024-01-02","ic_id":"07873","tn":-1.8,"tx":7.1,"rr":15.4,"n_obs":24},{"date":"2024-01-02","ic_id":"35136009","tn":5.7,"tx":5.9,"rr":null,"n_obs":2},{"date":"2024-01-02","ic_id":"MNWERO092","tn":5.7900000000000205,"tx":15.860000000000014,"rr":0.0,"n_obs":93},{"date":"2024-01-02","ic_id":"STATIC0253","tn":-8.569999999999993,"tx":1.330000000000041,"rr":0.0,"n_obs":92},{"date":"2024-01-03","ic_id":"00007","tn":0.6700000000000159,"tx":10.330000000000041,"rr":0.0,"n_obs":90},{"date":"2024-01-03","ic_id":"05784007","tn":-0.4,"tx":6.1,"rr":null,"n_obs":3},{"date":"2024-01-03","ic_id":"07383","tn":-5.5,"tx":4.1,"rr":0.0,"n_obs":24},{"date":"2024-01-03","ic_id":"07706","tn":-0.4,"tx":8.9,"rr":0.0,"n_obs":24},{"date":"2024-01-03","ic_id":"07724","tn":-2.0,"tx":6.9,"rr":0.0,"n_obs":23},{"date":"2024-01-03","ic_id":"07873","tn":-3.6,"tx":5.5,"rr":8.0,"n_obs":24},{"date":"2024-01-03","ic_id":"35136009","tn":-0.8,"tx":5.6,"rr":null,"n_obs":3},{"date":"2024-01-03","ic_id":"MNWERO092","tn":4.220000000000027,"tx":14.090000000000032,"rr":1.75,"n_obs":89},{"date":"2024-01-03","ic_id":"STATIC0253","tn":-7.579999999999984,"tx":2.2100000000000364,"rr":12.46,"n_obs":93},{"date":"2024-01-04","ic_id":"00007","tn":0.4500000000000455,"tx":9.680000000000007,"rr":0.0,"n_obs":93},{"date":"2024-01-04","ic_id":"05784007","tn":2.1,"tx":8.3,"rr":null,"n_obs":3},{"date":"2024-01-04","ic_id":"07383","tn":-5.4,"tx":4.0,"rr":0.0,"n_obs":24},{"date":"2024-01-04","ic_id":"07706","tn":0.6,"tx":9.5,"rr":0.0,"n_obs":24},{"date":"2024-01-04","ic_id":"07724","tn":-5.1,"tx":4.4,"rr":7.200000000000001,"n_obs":23},{"date":"2024-01-04","ic_id":"07873","tn":-2.4,"tx":6.5,"rr":0.0,"n_obs":23},{"date":"2024-01-04","ic_id":"35136009","tn":2.2,"tx":9.0,"rr":null,"n_obs":3},{"date":"2024-01-04","ic_id":"MNWERO092","tn":6.080000000000041,"tx":18.08000000000004,"rr":2.99,"n_obs":92},{"date":"2024-01-04","ic_id":"STATIC0253","tn":-8.289999999999964,"tx":1.3400000000000318,"rr":0.0,"n_obs":94},{"date":"2024-01-05","ic_id":"00007","tn":2.0500000000000114,"tx":12.200000000000045,"rr":0.0,"n_obs":94},{"date":"2024-01-05","ic_id":"05784007","tn":0.9,"tx":7.4,"rr":null,"n_obs":3},{"date":"2024-01-05","ic_id":"07383","tn":-3.7,"tx":6.0,"rr":0.0,"n_obs":24},{"date":"2024-01-05","ic_id":"07706","tn":2.0,"tx":13.6,"rr":0.0,"n_obs":24},{"date":"2024-01-05","ic_id":"07724","tn":-4.7,"tx":4.5,"rr":0.2,"n_obs":24},{"date":"2024-01-05","ic_id":"07873","tn":-3.3,"tx":6.2,"rr":0.0,"n_obs":24},{"date":"2024-01-05","ic_id":"35136009","tn":1.2,"tx":7.5,"rr":null,"n_obs":3},{"date":"2024-01-05","ic_id":"MNWERO092","tn":8.629999999999995,"tx":18.710000000000036,"rr":0.0,"n_obs":95},{"date":"2024-01-05","ic_id":"STATIC0253","tn":-9.759999999999991,"tx":-0.01999999999998181,"rr":0.0,"n_obs":93},{"date":"2024-01-06","ic_id":"00007","tn":1.400000000000034,"tx":11.020000000000039,"rr":13.820000000000002,"n_obs":93},{"date":"2024-01-06","ic_id":"05784007","tn":0.3,"tx":6.9,"rr":null,"n_obs":3},{"date":"2024-01-06","ic_id":"07383","tn":-2.4,"tx":6.4,"rr":0.0,"n_obs":23},{"date":"2024-01-06","ic_id":"07706","tn":1.6,"tx":11.2,"rr":0.0,"n_obs":24},{"date":"2024-01-06","ic_id":"07724","tn":-4.0,"tx":5.5,"rr":18.4,"n_obs":24},{"date":"2024-01-06","ic_id":"07873","tn":-2.7,"tx":7.2,"rr":5.8999999999999995,"n_obs":24},{"date":"2024-01-06","ic_id":"35136009","tn":-0.9,"tx":5.7,"rr":null,"n_obs":3},{"date":"2024-01-06","ic_id":"MNWERO092","tn":9.629999999999995,"tx":19.640000000000043,"rr":0.0,"n_obs":93},{"date":"2024-01-06","ic_id":"STATIC0253","tn":-8.560000000000002,"tx":1.3900000000000432,"rr":0.0,"n_obs":92},{"date":"2024-01-07","ic_id":"00007","tn":1.1899999999999977,"tx":11.160000000000025,"rr":0.0,"n_obs":93},{"date":"2024-01-07","ic_id":"05784007","tn":1.9,"tx":8.9,"rr":null,"n_obs":3},{"date":"2024-01-07","ic_id":"07383","tn":-6.8,"tx":2.9,"rr":0.0,"n_obs":23},{"date":"2024-01-07","ic_id":"07706","tn":0.1,"tx":9.3,"rr":0.0,"n_obs":23},{"date":"2024-01-07","ic_id":"07724","tn":-2.4,"tx":7.5,"rr":11.3,"n_obs":23},{"date":"2024-01-07","ic_id":"07873","tn":-2.1,"tx":7.1,"rr":0.0,"n_obs":24},{"date":"2024-01-07","ic_id":"35136009","tn":-3.2,"tx":3.7,"rr":null,"n_obs":3},{"date":"2024-01-07","ic_id":"MNWERO092","tn":7.720000000000027,"tx":17.230000000000018,"rr":6.4799999999999995,"n_obs":94},{"date":"2024-01-07","ic_id":"STATIC0253","tn":-6.17999999999995,"tx":4.830000000000041,"rr":0.0,"n_obs":95},{"date":"2024-01-08","ic_id":"00007","tn":3.420000000000016,"tx":3.420000000000016,"rr":0.0,"n_obs":1},{"date":"2024-01-08","ic_id":"07383","tn":-5.6,"tx":-5.6,"rr":0.0,"n_obs":1},{"date":"2024-01-08","ic_id":"07706","tn":1.2,"tx":1.2,"rr":0.0,"n_obs":1},{"date":"2024-01-08","ic_id":"07724","tn":-0.3,"tx":-0.3,"rr":0.0,"n_obs":1},{"date":"2024-01-08","ic_id":"07873","tn":-0.6,"tx":-0.6,"rr":0.0,"n_obs":1},{"date":"2024-01-08","ic_id":"MNWERO092","tn":9.0,"tx":9.0,"rr":0.0,"n_obs":1},{"date":"2024-01-08","ic_id":"STATIC0253","tn":-2.9399999999999977,"tx":-2.9399999999999977,"rr":0.0,"n_obs":1}],"silver":2687}</script>
+<script>
+'use strict';
+const byId = id => document.getElementById(id);
+const {gold, silver} = JSON.parse(byId('results').textContent);
+const stations = [...new Set(gold.map(row => row.ic_id))].sort();
+const days = [...new Set(gold.map(row => row.date))].sort();
+const fr = new Intl.NumberFormat('fr-FR', {maximumFractionDigits: 2});
+const format = value => value == null ? '—' : fr.format(value);
+const shortDay = value => value.slice(8,10) + '/' + value.slice(5,7);
+const station = byId('station'), day = byId('day'), canvas = byId('temperature');
+station.add(new Option('Toutes les stations', ''));
+day.add(new Option('Tous les jours', ''));
+stations.forEach(value => station.add(new Option(value)));
+days.forEach(value => day.add(new Option(shortDay(value) + '/2024', value)));
+byId('silver-count').textContent = format(silver);
+byId('gold-count').textContent = format(gold.length);
+byId('station-count').textContent = format(stations.length);
+let chartRows = [];
+
+function filtered() {
+  chartRows = gold.filter(row => (!station.value || row.ic_id === station.value) &&
+                                 (!day.value || row.date === day.value));
+  byId('row-count').textContent = chartRows.length + (chartRows.length === 1 ? ' agrégat affiché' : ' agrégats affichés');
+  const fragment = document.createDocumentFragment();
+  for (const row of chartRows) {
+    const tr = document.createElement('tr');
+    [shortDay(row.date), row.ic_id, format(row.tn), format(row.tx), format(row.n_obs)].forEach((value, i) => {
+      const td = document.createElement('td');
+      td.textContent = value;
+      if (i > 1) td.className = 'num';
+      tr.append(td);
+    });
+    fragment.append(tr);
+  }
+  byId('gold-rows').replaceChildren(fragment);
+  draw();
+}
+
+function draw() {
+  const {width, height} = canvas.getBoundingClientRect();
+  if (!width || !height) return;
+  const scale = window.devicePixelRatio || 1;
+  canvas.width = Math.round(width * scale);
+  canvas.height = Math.round(height * scale);
+  const c = canvas.getContext('2d');
+  c.scale(scale, scale);
+  const chartDays = day.value ? [day.value] : days;
+  const mean = values => values.length ? values.reduce((sum, value) => sum + value, 0) / values.length : null;
+  const points = chartDays.map(date => {
+    const rows = chartRows.filter(row => row.date === date);
+    return ['tn', 'tx'].map(key => mean(rows.map(row => row[key]).filter(Number.isFinite)));
+  });
+  const values = points.flat().filter(Number.isFinite);
+  const left = 43, right = width - 18, top = 14, bottom = height - 33;
+  const min = Math.floor(Math.min(0, ...values) / 5) * 5;
+  const max = Math.max(min + 5, Math.ceil(Math.max(0, ...values) / 5) * 5);
+  const x = index => chartDays.length === 1 ? (left + right) / 2 : left + index * (right - left) / (chartDays.length - 1);
+  const y = value => top + (max - value) * (bottom - top) / (max - min);
+  c.font = '12px system-ui';
+  c.fillStyle = '#a0b0c6';
+  c.textAlign = 'right';
+  for (let value = min; value <= max; value += 5) {
+    const level = y(value);
+    c.strokeStyle = '#2c3b50';
+    c.lineWidth = 1;
+    c.beginPath(); c.moveTo(left, level); c.lineTo(right, level); c.stroke();
+    c.fillText(value + '°', left - 7, level + 4);
+  }
+  c.textAlign = 'center';
+  chartDays.forEach((value, i) => c.fillText(shortDay(value), x(i), bottom + 21));
+  if (!values.length) {
+    c.fillText('Aucune température disponible', (left + right) / 2, (top + bottom) / 2);
+    return;
+  }
+  ['#8baaff', '#68e0c3'].forEach((color, series) => {
+    c.strokeStyle = c.fillStyle = color;
+    c.lineWidth = 2.5;
+    c.beginPath();
+    let connected = false;
+    points.forEach((point, index) => {
+      const value = point[series];
+      if (value == null) { connected = false; return; }
+      if (connected) c.lineTo(x(index), y(value));
+      else c.moveTo(x(index), y(value));
+      connected = true;
+    });
+    c.stroke();
+    points.forEach((point, index) => {
+      if (point[series] == null) return;
+      c.beginPath(); c.arc(x(index), y(point[series]), 3.8, 0, 2 * Math.PI); c.fill();
+    });
+  });
+}
+
+function choices(attribute, apply) {
+  const buttons = [...document.querySelectorAll('[data-' + attribute + ']')];
+  for (const button of buttons) button.addEventListener('click', () => {
+    buttons.forEach(other => other.setAttribute('aria-pressed', String(other === button)));
+    apply(button.dataset[attribute]);
+  });
+}
+
+choices('view', view => {
+  byId('lake').hidden = view !== 'lake';
+  byId('nimbus').hidden = view !== 'nimbus';
+  if (view === 'lake') draw();
+});
+choices('snapshot', snapshot => {
+  byId('snapshot-value').textContent = snapshot === 'old' ? '8,36 °C' : '9,36 °C';
+  byId('snapshot-text').textContent = snapshot === 'old' ? 'Valeur lue avant la correction.' : 'La correction ajoute 1 °C à la valeur de ce relevé agrégé.';
+});
+const bench = {'4GB':[6,1445,0],'512MB':[5.6,854,0],'128MB':[5.5,213,179],'64MB':[6.1,107,204]};
+function showMemory(limit) {
+  const [duration, peak, spill] = bench[limit];
+  byId('duration').textContent = format(duration) + ' s';
+  byId('peak').textContent = format(peak) + ' Mio';
+  byId('spill').textContent = format(spill) + ' Mio';
+}
+choices('memory', showMemory);
+const descriptions = [
+  'Aucun relevé traité.',
+  'La fenêtre [0, 2) s’ouvre avec un relevé de 10 °C.',
+  'La fenêtre [0, 2) contient deux relevés distincts et leur moyenne est de 12 °C.',
+  'Le relevé a existe déjà. Le doublon est ignoré et la moyenne reste à 12 °C.',
+  'Le jour 2 ferme la première fenêtre. La seconde contient une mesure de 18 °C et sera émise en fin de flux.'
+];
+let eventStep = 0;
+function showEvent() {
+  byId('event-output').textContent = descriptions[eventStep];
+  byId('next-event').disabled = eventStep === descriptions.length - 1;
+  document.querySelectorAll('.events li').forEach((li, index) => li.classList.toggle('current', index === eventStep - 1));
+}
+byId('next-event').addEventListener('click', () => {eventStep += 1; showEvent();});
+byId('reset-events').addEventListener('click', () => {eventStep = 0; showEvent();});
+station.addEventListener('change', filtered);
+day.addEventListener('change', filtered);
+new ResizeObserver(draw).observe(canvas);
+showMemory('64MB');
+filtered();
+</script>
+</body>
+</html>
