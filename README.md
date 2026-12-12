@@ -1,6 +1,6 @@
 # Nimbus · Portfolio Data
 
-Page commune aux projets académiques Nimbus et Nimbus Lake de Maëlla Makoulo (ESEO).
+Page commune aux projets académiques Nimbus et Nimbus Lake.
 
 ## Ouvrir la page
 
